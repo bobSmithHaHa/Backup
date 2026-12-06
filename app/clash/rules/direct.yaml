@@ -101,6 +101,14 @@ payload:
   - DOMAIN-SUFFIX,fengbao14.com
   - DOMAIN-SUFFIX,bfvvs.com
   - DOMAIN-SUFFIX,xluuss.com
+  # 荐片 H5 各可用播放线路与切片落地 CDN（2026-12-06 实测）
+  - DOMAIN-SUFFIX,czzyplay.com # CZ 线路 M3U8（原漏网走 Root 代理）
+  - DOMAIN-SUFFIX,dibgrt.com # CZ 线路 TS 切片落地 CDN（xgplay15.dibgrt.com，原走 Root 代理）
+  - DOMAIN-SUFFIX,xgplay15.com # XG 线路 M3U8 与 TS 切片（走代理触发 403，必须直连）
+  - DOMAIN-SUFFIX,xlzyd.com # XL 线路 TS 切片 CDN（g.xlzyd.com:9999，显式直连防 geosite 变动）
+  - DOMAIN-SUFFIX,ymuuy.com # HN 线路 TS 切片 CDN（hnts.ymuuy.com:65，显式直连防 geosite 变动）
+  - DOMAIN-SUFFIX,ppqrrs.com # WJ 线路 M3U8（显式直连防 geosite 变动）
+  - DOMAIN-SUFFIX,adfg8.vip # WJ 线路 TS 切片 CDN（原漏网走 Root 代理，直连比代理快 2.7 倍）
   # 极速资源（视频与图片）
   - DOMAIN-SUFFIX,jisuzyv.com
   - DOMAIN-SUFFIX,jisuimage.com
