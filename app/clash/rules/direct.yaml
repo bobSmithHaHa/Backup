@@ -94,6 +94,10 @@ payload:
   - DOMAIN-SUFFIX,dytt-cine.com
   - DOMAIN-SUFFIX,dytt-hot.com
   - DOMAIN-SUFFIX,jimxtc.com
+  # ─── POMO 4K原盘下载站家族（香港 Vapeline 机房，对代理 IP 返 444/522，必须直连）───
+  - DOMAIN-SUFFIX,pomo.mom # 主站与 www 同 IP：直连 33~71 KB/s 稳定；日本/新加坡/美国/香港节点全部 522/444/超时
+  - DOMAIN-SUFFIX,pomo4k.com # 姊妹站 PoMo Cinema 在线观看，与 pomo.mom 同服务器 45.207.199.254
+  - DOMAIN-SUFFIX,panpanpan.mom # 姊妹站 PanPanPan 网盘资源，45.207.199.248 同网段
   # 荐片 H5（电影天堂官方 H5 站；2026-11-25 实测直连全面快于代理，XL 线路 m3u8 走代理被 444 拒绝）
   # ⚠️ 仅 jianpian.tv 可直连，jianpian.com（客户端官网）被墙必须保持走代理
   - DOMAIN-SUFFIX,jianpian.tv
